@@ -36,4 +36,22 @@ Next, I created and managed security groups to organize users.
 
 I then assigned administrative roles to delegate specific privileges.
 
-1. Under **Roles & administrators**, I
+1. Under **Roles & administrators**, I selected the role I wanted to assign (for example, *Helpdesk Administrator*).  
+2. I clicked **+ Add assignments**, searched for the user, and added them to the role.  
+3. Finally, I confirmed the role assignment by checking the user’s profile under **Assigned roles**.
+
+I made sure to apply the **principle of least privilege**, giving each user only the access they needed.
+
+### Screenshot
+![Assigning admin roles](screenshots/assign-role.png)
+
+---
+
+## 🧾 Summary
+
+Through this lab, I:
+- Created and managed user accounts in Microsoft Entra ID.  
+- Organized users using security groups.  
+- Assigned and reviewed administrative roles securely.  
+
+This project demonstrates my practical understanding of Microsoft 365 and Entra ID administration — key tasks for any IT or Help Desk professional.
